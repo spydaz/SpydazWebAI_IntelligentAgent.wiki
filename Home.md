@@ -1,9 +1,8 @@
 Welcome to the SpydazWebAI_IntelligentAgent wiki!
 
 
-**# SpydazWebAI_IntelligentAgent**
-**# THE AGENT MODEL**
-**# AGENT MODELS: **
+SpydazWebAI_IntelligentAgent
+**THE AGENT MODEL**
 
 Multiple agent architectures created to for fill specific purposes can be created to work as individual entities or symbiotically.
 
